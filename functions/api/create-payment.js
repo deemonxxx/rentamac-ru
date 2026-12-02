@@ -16,9 +16,9 @@ export async function onRequestPost(context) {
 
     // Валидация
     const PLANS = {
-      daily:   { label: 'Суточный — 350 ₽/сут',  amount: '350 ₽' },
-      weekly:  { label: 'Недельный — 2 100 ₽/нед', amount: '2 100 ₽' },
-      monthly: { label: 'Месячный — 7 350 ₽/мес',  amount: '7 350 ₽' },
+      daily:   { label: 'Суточный — 450 ₽/сут',  amount: '450 ₽' },
+      weekly:  { label: 'Недельный — 2 600 ₽/нед', amount: '2 600 ₽' },
+      monthly: { label: 'Месячный — 9 450 ₽/мес',  amount: '9 450 ₽' },
     };
 
     if (!plan || !PLANS[plan]) {

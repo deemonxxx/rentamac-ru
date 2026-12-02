@@ -155,25 +155,25 @@
             <span class="plan-label-name">Суточный</span>
             <span class="plan-label-desc">Для коротких задач и тестов</span>
           </div>
-          <span class="plan-label-price"><small>в сутки</small>350 ₽</span>
+          <span class="plan-label-price"><small>в сутки</small>450 ₽</span>
         </label>
 
         <input type="radio" name="plan" id="plan-weekly" value="weekly" class="plan-option" checked>
         <label for="plan-weekly" class="plan-label">
           <div class="plan-label-left">
             <span class="plan-label-name">Недельный 🔥</span>
-            <span class="plan-label-desc">Скидка 14% · экономия 350 ₽</span>
+            <span class="plan-label-desc">Скидка 17% · экономия 550 ₽</span>
           </div>
-          <span class="plan-label-price"><small>в неделю</small>2 100 ₽</span>
+          <span class="plan-label-price"><small>в неделю</small>2 600 ₽</span>
         </label>
 
         <input type="radio" name="plan" id="plan-monthly" value="monthly" class="plan-option">
         <label for="plan-monthly" class="plan-label">
           <div class="plan-label-left">
             <span class="plan-label-name">Месячный</span>
-            <span class="plan-label-desc">Скидка 30% · экономия 3 150 ₽</span>
+            <span class="plan-label-desc">Скидка 30% · экономия 4 050 ₽</span>
           </div>
-          <span class="plan-label-price"><small>в месяц</small>7 350 ₽</span>
+          <span class="plan-label-price"><small>в месяц</small>9 450 ₽</span>
         </label>
       </div>
 
@@ -290,9 +290,9 @@
 <script>
   // Тарифы — соответствуют лендингу rentamac.ru
   const PLANS = {
-    daily:   { name: 'Суточный',  total: 350,  period: '1 сутки',  suffix: '/сут' },
-    weekly:  { name: 'Недельный', total: 2100, period: '1 неделю', suffix: '/нед' },
-    monthly: { name: 'Месячный',  total: 7350, period: '1 месяц',  suffix: '/мес' },
+    daily:   { name: 'Суточный',  total: 450,  period: '1 сутки',  suffix: '/сут' },
+    weekly:  { name: 'Недельный', total: 2600, period: '1 неделю', suffix: '/нед' },
+    monthly: { name: 'Месячный',  total: 9450, period: '1 месяц',  suffix: '/мес' },
   };
   function getPlan() {
     return document.querySelector('input[name="plan"]:checked')?.value || 'weekly';
